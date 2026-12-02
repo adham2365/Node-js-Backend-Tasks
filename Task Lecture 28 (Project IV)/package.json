@@ -11,7 +11,8 @@
     "typecheck": "tsc --noEmit && tsc -p tsconfig.client.json --noEmit",
     "db:studio": "npx drizzle-kit studio",
     "db:generate": "npx drizzle-kit generate",
-    "db:migrate": "npx drizzle-kit migrate"
+    "db:migrate": "npx drizzle-kit migrate",
+    "db:seed": "node src/seed.ts"
   },
   "keywords": [
     "flashcards",
