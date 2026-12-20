@@ -1,4 +1,5 @@
 import mongoose from 'mongoose';
+import { Review } from "./Review.js";
 
 const movieSchema = new mongoose.Schema({
     year: { type: Number, required: true, min: 1888, max: 2100 },
