@@ -8,7 +8,7 @@ import { reviewSchema } from "../validation-schemas/review.schema.js";
 export const reviewRouter = express.Router();
 
 reviewRouter.get("/my", isAuthenticated, async (req, res) => {
-    const reviews = await Review.getAllReviews();
+    const reviews = await Review.getAllUserReviews(req.session.userId);
 
     return res.status(200).json({
         data: reviews

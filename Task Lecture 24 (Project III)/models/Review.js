@@ -17,10 +17,10 @@ const reviewSchema = new mongoose.Schema({
                 .populate("user")
                 .populate("movie");
         },
-        getAllReviews() {
+        getAllUserReviews(userId) {
             return mongoose
                 .model("Review")
-                .find()
+                .find({ user: userId })
                 .populate("user", "_id")
                 .populate("movie", "_id title year image");
         },
